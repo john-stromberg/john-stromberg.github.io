@@ -56,11 +56,11 @@ export const featuredProjects = [
     demoUrl: 'https://john-stromberg.github.io/macro-desk/',
     stack: 'Next.js · TypeScript',
     blurb:
-      'Macro hedge fund PM and research desk: fund book with factor risk and P&L, living theses, catalyst calendar, scenario shock packs, and market tools for surprises, curves, policy, regimes, and cross-asset tape.',
+      'Macro hedge fund PM and trade-support desk: morning brief, fund book with factor risk and P&L, ticket staging and what-if sizing, scenario shock packs, market tools, and an in-product Learn glossary.',
     highlights: [
-      'Book view with AUM, gross/net, VaR, and sleeve filters',
-      'Theses linked to live expressions and upcoming catalysts',
-      'Scenario lab with estimated fund P&L winners and losers',
+      'PM morning brief with ready tickets, catalysts, and worst scenario',
+      'Trade-support queue with pre-trade checks, size slider, and session status',
+      'Learn guides and glossary for VaR, 2s10s, surprise, tickets, and theses',
     ],
   },
   {
