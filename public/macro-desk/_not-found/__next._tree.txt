@@ -1,4 +1,4 @@
 :HL["/macro-desk/_next/static/chunks/2-y5_3b5d77vp.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"0ME1SxE4t8Hyrwb3A_4gA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"uDe31Yul7QEh18KCx9yUA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
